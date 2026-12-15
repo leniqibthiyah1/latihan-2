@@ -1,3 +1,4 @@
+import "./tombol";
 type User = { id: number; name: string; age: number };
 
 const users: User[] = [

@@ -1,11 +1,44 @@
-.card h2 { font-size: 18px; margin: 0 0 8px; }
-.card p { font-weight: 400; margin: 0; }
-.api { max-width: 960px; margin: 32px auto; padding: 0 16px; }
-.api button {
-  background: #4f46e5;
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  background: #f3f4f8;
+  color: #1f2937;
+}
+
+header {
+  background: linear-gradient(90deg, #4f46e5, #ec4899);
   color: white;
-  border: 0;
-  border-radius: 8px;
-  padding: 12px 20px;
-  cursor: pointer;
+  text-align: center;
+  padding: 16px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  max-width: 960px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: white;
+  border-top: 5px solid #4f46e5;
+  border-radius: 12px;
+  padding: 40px 24px;
+  text-align: center;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s;
+}
+
+.card:nth-child(even) { border-top-color: #ec4899; }
+.card:hover { transform: translateY(-6px); }
+
+footer { text-align: center; color: #6b7280; padding: 16px; }
+
+@media (min-width: 768px) {
+  .cards { grid-template-columns: repeat(3, 1fr); }
 }
