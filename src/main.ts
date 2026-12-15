@@ -30,3 +30,16 @@ function groupByAge(users: User[]): { adult: User[]; minor: User[] } {
 }
 
 console.log(groupByAge(users));
+
+// Nomor 4
+type ApiUser = { id: number; name: string; email: string };
+
+async function getUsers(): Promise<ApiUser[]> {
+  const res = await fetch("https://jsonplaceholder.typicode.com/users");
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+}
+
+getUsers()
+  .then((data) => console.log(data))
+  .catch((err) => console.error("Gagal mengambil data:", err));
