@@ -1,13 +1,29 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>latihan-2</title>
+    <title>Latihan 2</title>
+    <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
-    <div id="app"></div>
+    <header><h1>Latihan 2</h1></header>
+    <main>
+      <div class="cards">
+        <article class="card"><h2>Semantic HTML</h2><p>Tag sesuai fungsinya.</p></article>
+        <article class="card"><h2>Grid</h2><p>Menyusun kartu jadi kolom.</p></article>
+        <article class="card"><h2>Responsive</h2><p>Nyaman di HP dan laptop.</p></article>
+        <article class="card"><h2>Array</h2><p>map, filter, find, reduce.</p></article>
+        <article class="card"><h2>TypeScript</h2><p>Kode dicek lewat tipe.</p></article>
+        <article class="card"><h2>Fetch</h2><p>Mengambil data dari server.</p></article>
+      </div>
+      <section style="max-width: 960px; margin: 32px auto; padding: 0 16px">
+        <h2>Daftar Pengguna</h2>
+        <button id="load-users" type="button">Tampilkan Pengguna</button>
+        <ul id="user-list"></ul>
+      </section>
+    </main>
+    <footer><p>Footer Latihan 2</p></footer>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
